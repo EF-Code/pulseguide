@@ -9,12 +9,12 @@ export default function Header() {
           <span className="text-green-700 font-bold text-xl">MyHealth Naija</span>
         </Link>
         <nav className="space-x-4">
-          <Link to="/menu" className="text-green-700 hover:underline font-medium">
-            Topics
-          </Link>
-          <a href="https://vercel.com" className="text-gray-500 hover:text-green-600 text-sm" target="_blank">
-            About
-          </a>
+            <Link to="/menu" className="text-green-700 hover:underline font-medium">
+                Topics
+            </Link>
+            <Link to="/about" className="text-gray-500 hover:text-green-600 text-sm">
+                About
+            </Link>
         </nav>
       </div>
     </header>
