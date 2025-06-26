@@ -4,7 +4,7 @@ import Layout from "../components/Layout";
 import tipsData from "../data/healthTips.json";
 
 const languageLabels = {
-  hausa: "🇳🇬 Hausa",
+  hausa: "🔵 Hausa",
   yoruba: "🟢 Yoruba",
   igbo: "🟡 Igbo"
 };
@@ -88,7 +88,7 @@ export default function Advice() {
             tips.map((tip, idx) => (
               <div key={idx} className="mb-6 border-b pb-4">
                 <p className="text-green-800 mb-2 font-medium">
-                  Tip #{idx + 1}
+                  #{idx + 1}
                 </p>
                 {viewMode === "read" ? (
                   <p className="text-gray-700 text-lg">{tip}</p>
