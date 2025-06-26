@@ -72,17 +72,17 @@ const features = [
   {
     icon: "📱",
     title: "Mobile-Friendly",
-    description: "Works on all devices, even low-end phones and poor networks."
+    description: "Works on all devices, even on low-end phones and on poor networks."
   },
   {
     icon: "📖",
     title: "Trusted Information",
-    description: "Tips drawn from verified health recommendations and community needs."
+    description: "Tips drawn from verified healthcare institutions and practitioners."
   },
   {
     icon: "🤝",
     title: "Community First",
-    description: "Built to empower underserved neighborhoods through simple, accessible design."
+    description: "Built to empower rural neighborhoods through simple, accessible design."
   },
   {
     icon: "🚰",
