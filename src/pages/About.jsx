@@ -15,7 +15,7 @@ export default function About() {
           <h3 className="text-green-700 font-semibold mb-2 text-xl">🎯 Our Mission</h3>
           <p className="text-gray-600 mb-4">
             To bridge the health information gap for rural and underserved communities using mobile-friendly,
-            multilingual content in audio and text formats.
+            multilingual content in audio and text formats and supply digital health tools with remote patient monitoring systems for the wellbeing of our beloved Nigerians.
           </p>
 
           <h3 className="text-green-700 font-semibold mb-2 text-xl">🤝 Partners & Contributors</h3>

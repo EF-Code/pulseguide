@@ -5,26 +5,20 @@ const AuthContext = createContext();
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
 
+  // Load from localStorage once at startup
   useEffect(() => {
-    const stored = localStorage.getItem("myhealth_user");
-    if (stored) setUser(JSON.parse(stored));
+    const storedUser = localStorage.getItem("user");
+    if (storedUser) {
+      setUser(JSON.parse(storedUser));
+    }
   }, []);
 
-  const register = (username, password) => {
-    const users = JSON.parse(localStorage.getItem("myhealth_users") || "{}");
-    if (users[username]) return false; // user already exists
-    users[username] = password;
-    localStorage.setItem("myhealth_users", JSON.stringify(users));
-    login(username, password);
-    return true;
-  };
-
   const login = (username, password) => {
-    const users = JSON.parse(localStorage.getItem("myhealth_users") || "{}");
-    if (users[username] === password) {
+    // Replace this with real auth logic later
+    if (username && password) {
       const newUser = { username };
       setUser(newUser);
-      localStorage.setItem("myhealth_user", JSON.stringify(newUser));
+      localStorage.setItem("user", JSON.stringify(newUser));
       return true;
     }
     return false;
@@ -32,11 +26,11 @@ export function AuthProvider({ children }) {
 
   const logout = () => {
     setUser(null);
-    localStorage.removeItem("myhealth_user");
+    localStorage.removeItem("user");
   };
 
   return (
-    <AuthContext.Provider value={{ user, login, register, logout }}>
+    <AuthContext.Provider value={{ user, login, logout }}>
       {children}
     </AuthContext.Provider>
   );
