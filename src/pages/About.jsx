@@ -19,7 +19,7 @@ export default function About() {
           </p>
 
           <h3 className="text-green-700 font-semibold mb-2 text-xl">🤝 Partners & Contributors</h3>
-          <p className="text-gray-600 mb-4">Developed by Bingham University Students.</p>
+          <p className="text-gray-600 mb-4">Developed by TechMob.</p>
 
         </div>
       </div>
