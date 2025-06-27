@@ -1,0 +1,37 @@
+import { createContext, useContext, useState, useEffect } from "react";
+
+const AuthContext = createContext();
+
+export function AuthProvider({ children }) {
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    const stored = localStorage.getItem("myhealth_user");
+    if (stored) setUser(JSON.parse(stored));
+  }, []);
+
+  const login = (username, password) => {
+    if (username && password) {
+      const newUser = { username };
+      setUser(newUser);
+      localStorage.setItem("myhealth_user", JSON.stringify(newUser));
+      return true;
+    }
+    return false;
+  };
+
+  const logout = () => {
+    setUser(null);
+    localStorage.removeItem("myhealth_user");
+  };
+
+  return (
+    <AuthContext.Provider value={{ user, login, logout }}>
+      {children}
+    </AuthContext.Provider>
+  );
+}
+
+export function useAuth() {
+  return useContext(AuthContext);
+}
