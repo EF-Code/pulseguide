@@ -26,22 +26,22 @@ export default function Landing() {
 
           {/* Auth Buttons */}
           <div className="mt-6">
-  {!user ? (
-    <button
-      onClick={() => navigate("/login")}
-      className="mt-4 bg-white border border-green-600 text-green-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-green-600 hover:text-white transition"
-    >
-      🔐 Login to Continue
-    </button>
-  ) : (
-    <button
-      onClick={logout}
-      className="mt-4 bg-red-100 border border-red-500 text-red-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-red-600 hover:text-white transition"
-    >
-      🚪 Logout ({user.username})
-    </button>
-  )}
-</div>
+            {!user ? (
+              <button
+                onClick={() => navigate("/auth")}
+                className="mt-4 bg-white border border-green-600 text-green-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-green-600 hover:text-white transition"
+              >
+                📝 Sign Up to Continue
+              </button>
+            ) : (
+              <button
+                onClick={logout}
+                className="mt-4 bg-red-100 border border-red-500 text-red-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-red-600 hover:text-white transition"
+              >
+                🚪 Logout ({user.username})
+              </button>
+            )}
+          </div>
         </div>
       </section>
 

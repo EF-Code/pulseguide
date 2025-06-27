@@ -3,7 +3,7 @@ import Landing from "./pages/Landing.jsx";
 import Menu from "./pages/Menu.jsx";
 import Advice from "./pages/Advice.jsx";
 import About from "./pages/About.jsx";
-import Login from "./pages/Login.jsx";
+import AuthPage from "./pages/AuthPage.jsx"; // New combined auth page
 import { AuthProvider } from "./context/AuthContext.jsx";
 import PrivateRoute from "./components/PrivateRoute.jsx";
 
@@ -12,7 +12,7 @@ export default function App() {
     <AuthProvider>
       <Routes>
         <Route path="/" element={<Landing />} />
-        <Route path="/login" element={<Login />} />
+        <Route path="/auth" element={<AuthPage />} />
         <Route path="/about" element={<About />} />
         
         {/* Protected routes */}
