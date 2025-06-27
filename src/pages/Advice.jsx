@@ -4,6 +4,7 @@ import Layout from "../components/Layout";
 import tipsData from "../data/healthTips.json";
 
 const languageLabels = {
+  english: "🟣 English",
   hausa: "🔵 Hausa",
   yoruba: "🟢 Yoruba",
   igbo: "🟡 Igbo"
@@ -13,13 +14,16 @@ export default function Advice() {
   const query = new URLSearchParams(useLocation().search);
   const category = query.get("category") || "malaria";
 
-  const [lang, setLang] = useState("hausa");
+  const [lang, setLang] = useState("english");
   const [tips, setTips] = useState([]);
-  const [viewMode, setViewMode] = useState("read"); // read or listen
+  const [viewMode, setViewMode] = useState("read");
 
   useEffect(() => {
-    setTips(tipsData[category]?.[lang] || []);
+    const selectedTips = tipsData[category]?.[lang] || [];
+    setTips(selectedTips);
   }, [category, lang]);
+
+  const availableLanguages = Object.keys(tipsData[category] || {});
 
   return (
     <Layout>
@@ -41,10 +45,13 @@ export default function Advice() {
 
         {/* Language Switcher */}
         <div className="flex gap-3 mb-6 flex-wrap">
-          {Object.keys(tipsData[category] || {}).map((key) => (
+          {["english", ...availableLanguages.filter(l => l !== "english")].map((key) => (
             <button
               key={key}
-              onClick={() => setLang(key)}
+              onClick={() => {
+                setLang(key);
+                setViewMode("read"); // reset to read mode on switch
+              }}
               className={`px-4 py-2 rounded-md font-medium transition ${
                 key === lang
                   ? "bg-green-600 text-white"
@@ -87,9 +94,7 @@ export default function Advice() {
           ) : (
             tips.map((tip, idx) => (
               <div key={idx} className="mb-6 border-b pb-4">
-                <p className="text-green-800 mb-2 font-medium">
-                  #{idx + 1}
-                </p>
+                <p className="text-green-800 mb-2 font-medium">#{idx + 1}</p>
                 {viewMode === "read" ? (
                   <p className="text-gray-700 text-lg">{tip}</p>
                 ) : (

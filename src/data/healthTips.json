@@ -1,173 +1,222 @@
 {
-    "malaria": {
-      "hausa": [
-        "Ku kwana a cikin hanyar kariya daga sauro.",
-        "Kula da tsaftar muhalli don hana sauro ninkaya.",
-        "A guji ruwa tsaye kusa da gida."
+  "malaria": {
+    "english": [
+      "Sleep under mosquito nets to avoid bites.",
+      "Maintain a clean environment to prevent mosquito breeding.",
+      "Avoid stagnant water near your home."
+    ],
+    "hausa": [
+      "Ku kwana a cikin hanyar kariya daga sauro.",
+      "Kula da tsaftar muhalli don hana sauro ninkaya.",
+      "A guji ruwa tsaye kusa da gida."
+    ],
+    "yoruba": [
+      "Ma ṣe gbagbe lati lo neti l’ale.",
+      "Fọ ibi ti omi duro nigbagbogbo.",
+      "Lo oogun egboogi malaria bi dokita ba sọ."
+    ],
+    "igbo": [
+      "Jiri neti mee ka ị ghara inweta malaria.",
+      "Wee sachaa ebe mmiri n’egosi.",
+      "Iji ọgwụ mgbochi malaria bụ ihe dị mkpa."
+    ]
+  },
+  "hygiene": {
+      "english": [
+        "Wash your hands regularly with soap.",
+        "Avoid using unclean toilets.",
+        "Clean food items before eating."
       ],
-      "yoruba": [
-        "Ma ṣe gbagbe lati lo neti l’ale.",
-        "Fọ ibi ti omi duro nigbagbogbo.",
-        "Lo oogun egboogi malaria bi dokita ba sọ."
+    "hausa": [
+      "A rika wanke hannu da sabulu.",
+      "A guji amfani da bandaki mara tsafta.",
+      "Tsaftace kayayyakin abinci kafin amfani."
+    ],
+    "yoruba": [
+      "Fọ ọwọ rẹ nigbagbogbo pẹlu ọṣẹ.",
+      "Ma lo ile-igbonse ti ko mọ.",
+      "Wẹ eso ati ẹfọ ṣaaju ki o to jẹ wọn."
+    ],
+    "igbo": [
+      "Sacha aka gi ugboro ugboro na sabulu.",
+      "Ejila toilet na adighi ọcha.",
+      "Sachaa nri tupu iri ya."
+    ]
+  },
+  "nutrition": {
+    "english": [
+      "Eat nutritious meals daily.",
+      "Include fruits and vegetables in your diet.",
+      "Drink plenty of water every day."
+    ],
+    "hausa": [
+      "Ci abinci mai gina jiki kowace rana.",
+      "Kara amfani da kayan lambu a abinci.",
+      "Rinka shan ruwa da yawa."
+    ],
+    "yoruba": [
+      "Maa jẹun to ni ilera lojojumo.",
+      "Ṣe afikun eso ati ẹfọ ninu ounjẹ rẹ.",
+      "Mu omi to pọju lojoojumọ."
+    ],
+    "igbo": [
+      "Nri nri dị mma kwa ụbọchị.",
+      "Tinyekwa akwukwo nri na nri gi.",
+      "Na-aṅụ mmiri kwa ụbọchị nke ọma."
+    ]
+  },
+  "maternal health": {
+    "english": [
+      "Pregnant women should visit doctors regularly.",
+      "Eat balanced meals during pregnancy.",
+      "Avoid alcohol and tobacco while pregnant."
+    ],
+    "hausa": [
+      "Mata masu juna biyu su dinga ganin likita.",
+      "Ci abinci mai gina jiki yayin daukar ciki.",
+      "A guji shan taba da barasa yayin ciki."
+    ],
+    "yoruba": [
+      "Awon obinrin ti o loyun ki won maa ri dokita.",
+      "Maa jẹun to ni ilera nigba oyun.",
+      "Yago fun mimu taba ati oti nigba oyun."
+    ],
+    "igbo": [
+      "Ụmụ nwanyị ime kwesịrị ị na-eleta dọkịta.",
+      "Nri nri bara uru mgbe ị na-ime.",
+      "Zere ịṅụ sịga na mmanya n'oge ime."
+    ]
+  },
+  "child care": {
+    "english": [
+      "Children should wash hands before eating.",
+      "Don’t let children drink unsafe water.",
+      "Ensure children receive vaccinations."
+    ],
+    "hausa": [
+      "Yara su rika wanke hannu kafin cin abinci.",
+      "Kada a bar yara su sha ruwa mara tsafta.",
+      "A tabbatar da yara suna samun rigakafi."
+    ],
+    "yoruba": [
+      "Ki ọmọ rẹ maa fọ ọwọ ṣaajuun.",
+      "Ma jẹ ki ọmọ mu omi ti ko mọ.",
+      "Ṣe idaniloju pe ọmọ rẹ gba ajesara."
+    ],
+    "igbo": [
+      "Mee ka ụmụaka sachaa aka tupu nri.",
+      "Ekwela ka ụmụaka na-aṅụ mmiri na-adịghị ọcha.",
+      "Jide n'aka na ha na-enweta ọgwụ mgbochi."
+    ]
+  },
+  "water safety": {
+    "english": [
+      "Boil water before drinking.",
+      "Drink only clean water.",
+      "Avoid water from rivers or ponds."
+    ],
+    "hausa": [
+      "A rika tafasa ruwa kafin sha.",
+      "Ruwa da ake sha ya kasance mai tsafta.",
+      "Guji sha daga tabkin ruwa ko rafuka."
+    ],
+    "yoruba": [
+      "Bọ omi ki o to mu.",
+      "Lo omi mimọ nikan fun mimu.",
+      "Ma mu omi lati odo tabi adagun."
+    ],
+    "igbo": [
+      "Tupuu mmiri tupu ịṅụ ya.",
+      "Naanị jiri mmiri dị ọcha.",
+      "Zere ịṅụ mmiri si na ọdọ ma ọ bụ ọdọ mmiri."
+    ]
+  },
+  "first aid": {
+    "english": [
+      "Clean wounds before applying bandages.",
+      "Keep a first aid kit at home.",
+      "Learn basic first aid procedures."
+    ],
+    "hausa": [
+      "A tan cuta da tsafta kafin dinki ko bandeji.",
+      "Rike kayan agajin gaggawa a gida.",
+      "A rika koyo yadda ake taimakawa gaggawa."
+    ],
+    "yoruba": [
+      "Nu ọgbẹ ki o to fi bandeji.",
+      "Ni apoti iranwọ pajawiri ni ile.",
+      "Kọ ẹkọ bi a ṣe n fun ni iranwọ pajawiri."
+    ],
+    "igbo": [
+      "Sachaa mmerụ tupu itinye bandeeji.",
+      "Nwere igbe enyemaka mbụ n'ụlọ.",
+      "Mụta ụzọ enyemaka mbụ si arụ ọrụ."
+    ]
+  },
+  "mental health": {
+      "english": [
+        "Take time to rest and relax.",
+        "Talking to someone can help.",
+        "Exercise to reduce stress."
       ],
-      "igbo": [
-        "Jiri neti mee ka ị ghara inweta malaria.",
-        "Wee sachaa ebe mmiri n’egosi.",
-        "Iji ọgwụ mgbochi malaria bụ ihe dị mkpa."
-      ]
-    },
-    "hygiene": {
-      "hausa": [
-        "A rika wanke hannu da sabulu.",
-        "A guji amfani da bandaki mara tsafta.",
-        "Tsaftace kayayyakin abinci kafin amfani."
-      ],
-      "yoruba": [
-        "Fọ ọwọ rẹ nigbagbogbo pẹlu ọṣẹ.",
-        "Ma lo ile-igbonse ti ko mọ.",
-        "Wẹ eso ati ẹfọ ṣaaju ki o to jẹ wọn."
-      ],
-      "igbo": [
-        "Sacha aka gi ugboro ugboro na sabulu.",
-        "Ejila toilet na adighi ọcha.",
-        "Sachaa nri tupu iri ya."
-      ]
-    },
-    "nutrition": {
-      "hausa": [
-        "Ci abinci mai gina jiki kowace rana.",
-        "Kara amfani da kayan lambu a abinci.",
-        "Rinka shan ruwa da yawa."
-      ],
-      "yoruba": [
-        "Maa jẹun to ni ilera lojojumo.",
-        "Ṣe afikun eso ati ẹfọ ninu ounjẹ rẹ.",
-        "Mu omi to pọju lojoojumọ."
-      ],
-      "igbo": [
-        "Nri nri dị mma kwa ụbọchị.",
-        "Tinyekwa akwukwo nri na nri gi.",
-        "Na-aṅụ mmiri kwa ụbọchị nke ọma."
-      ]
-    },
-    "maternal health": {
-      "hausa": [
-        "Mata masu juna biyu su dinga ganin likita.",
-        "Ci abinci mai gina jiki yayin daukar ciki.",
-        "A guji shan taba da barasa yayin ciki."
-      ],
-      "yoruba": [
-        "Awon obinrin ti o loyun ki won maa ri dokita.",
-        "Maa jẹun to ni ilera nigba oyun.",
-        "Yago fun mimu taba ati oti nigba oyun."
-      ],
-      "igbo": [
-        "Ụmụ nwanyị ime kwesịrị ị na-eleta dọkịta.",
-        "Nri nri bara uru mgbe ị na-ime.",
-        "Zere ịṅụ sịga na mmanya n'oge ime."
-      ]
-    },
-    "child care": {
-      "hausa": [
-        "Yara su rika wanke hannu kafin cin abinci.",
-        "Kada a bar yara su sha ruwa mara tsafta.",
-        "A tabbatar da yara suna samun rigakafi."
-      ],
-      "yoruba": [
-        "Ki ọmọ rẹ maa fọ ọwọ ṣaajuun.",
-        "Ma jẹ ki ọmọ mu omi ti ko mọ.",
-        "Ṣe idaniloju pe ọmọ rẹ gba ajesara."
-      ],
-      "igbo": [
-        "Mee ka ụmụaka sachaa aka tupu nri.",
-        "Ekwela ka ụmụaka na-aṅụ mmiri na-adịghị ọcha.",
-        "Jide n'aka na ha na-enweta ọgwụ mgbochi."
-      ]
-    },
-    "water safety": {
-      "hausa": [
-        "A rika tafasa ruwa kafin sha.",
-        "Ruwa da ake sha ya kasance mai tsafta.",
-        "Guji sha daga tabkin ruwa ko rafuka."
-      ],
-      "yoruba": [
-        "Bọ omi ki o to mu.",
-        "Lo omi mimọ nikan fun mimu.",
-        "Ma mu omi lati odo tabi adagun."
-      ],
-      "igbo": [
-        "Tupuu mmiri tupu ịṅụ ya.",
-        "Naanị jiri mmiri dị ọcha.",
-        "Zere ịṅụ mmiri si na ọdọ ma ọ bụ ọdọ mmiri."
-      ]
-    },
-    "first aid": {
-      "hausa": [
-        "A tan cuta da tsafta kafin dinki ko bandeji.",
-        "Rike kayan agajin gaggawa a gida.",
-        "A rika koyo yadda ake taimakawa gaggawa."
-      ],
-      "yoruba": [
-        "Nu ọgbẹ ki o to fi bandeji.",
-        "Ni apoti iranwọ pajawiri ni ile.",
-        "Kọ ẹkọ bi a ṣe n fun ni iranwọ pajawiri."
-      ],
-      "igbo": [
-        "Sachaa mmerụ tupu itinye bandeeji.",
-        "Nwere igbe enyemaka mbụ n'ụlọ.",
-        "Mụta ụzọ enyemaka mbụ si arụ ọrụ."
-      ]
-    },
-    "mental health": {
-      "hausa": [
-        "Yana da muhimmanci a huta sosai.",
-        "Magana da wani na iya taimakawa.",
-        "A guji damuwa ta hanyar motsa jiki."
-      ],
-      "yoruba": [
-        "Duro si isinmi to peye.",
-        "Sọ fun ẹnikan bi o ba ni wahala inu.",
-        "Ṣe idaraya lati dinku aapọn."
-      ],
-      "igbo": [
-        "Nọdụ ọdụ n’isi na-ezu ike.",
-        "Kwuo okwu na onye ị tụkwasịrị obi.",
-        "Mee mgbatị ahụ iji belata nrụgide."
-      ]
-    },
-    "disease prevention": {
-      "hausa": [
-        "A rika wanke hannu bayan fita daga toilet.",
-        "Yi allurar rigakafi yadda likita ya fada.",
-        "Guji cudanya da masu cuta."
-      ],
-      "yoruba": [
-        "Fọ ọwọ rẹ lẹyin lilo ile-igbonse.",
-        "Gba ajesara to yẹ ni akoko to tọ.",
-        "Yago fun ifọwọkan pẹlu awọn alaisan."
-      ],
-      "igbo": [
-        "Sachaa aka gị mgbe ịpụchara n’ime toilet.",
-        "Nata ọgwụ mgbochi mgbe achọrọ ya.",
-        "Zere ịnọ nso mmadụ nwere ọrịa."
-      ]
-    },
-    "common illnesses": {
-      "hausa": [
-        "A rika ganin likita idan ba a jin dadi.",
-        "Kar a sha magani ba tare da shawarar likita ba.",
-        "A daina jinkirta neman taimako."
-      ],
-      "yoruba": [
-        "Ma lọ wo dokita ti ara ba n ṣe e.",
-        "Ma lo oogun laisi ifọwọsi dokita.",
-        "Ma ṣe pẹ lati wa iranlọwọ."
-      ],
-      "igbo": [
-        "Gaa hụ dọkịta ma ọ bụrụ na ị naghị ahụ ike.",
-        "Ekwela ka ịṅụ ọgwụ n’enweghị nduzi.",
-        "Ekwela ka ọrịa gawa ogologo oge tupu ịchọ enyemaka."
-      ]
-    }
+    "hausa": [
+      "Yana da muhimmanci a huta sosai.",
+      "Magana da wani na iya taimakawa.",
+      "A guji damuwa ta hanyar motsa jiki."
+    ],
+    "yoruba": [
+      "Duro si isinmi to peye.",
+      "Sọ fun ẹnikan bi o ba ni wahala inu.",
+      "Ṣe idaraya lati dinku aapọn."
+    ],
+    "igbo": [
+      "Nọdụ ọdụ n’isi na-ezu ike.",
+      "Kwuo okwu na onye ị tụkwasịrị obi.",
+      "Mee mgbatị ahụ iji belata nrụgide."
+    ]
+  },
+  "disease prevention": {
+    "english": [
+      "Wash hands after using the toilet.",
+      "Get vaccinated as recommended.",
+      "Avoid contact with sick individuals."
+    ],
+    "hausa": [
+      "A rika wanke hannu bayan fita daga toilet.",
+      "Yi allurar rigakafi yadda likita ya fada.",
+      "Guji cudanya da masu cuta."
+    ],
+    "yoruba": [
+      "Fọ ọwọ rẹ lẹyin lilo ile-igbonse.",
+      "Gba ajesara to yẹ ni akoko to tọ.",
+      "Yago fun ifọwọkan pẹlu awọn alaisan."
+    ],
+    "igbo": [
+      "Sachaa aka gị mgbe ịpụchara n’ime toilet.",
+      "Nata ọgwụ mgbochi mgbe achọrọ ya.",
+      "Zere ịnọ nso mmadụ nwere ọrịa."
+    ]
+  },
+  "common illnesses": {
+    "english": [
+      "See a doctor if you feel unwell.",
+      "Don’t take medicine without advice.",
+      "Seek help early if symptoms appear."
+    ],
+    "hausa": [
+      "A rika ganin likita idan ba a jin dadi.",
+      "Kar a sha magani ba tare da shawarar likita ba.",
+      "A daina jinkirta neman taimako."
+    ],
+    "yoruba": [
+      "Ma lọ wo dokita ti ara ba n ṣe e.",
+      "Ma lo oogun laisi ifọwọsi dokita.",
+      "Ma ṣe pẹ lati wa iranlọwọ."
+    ],
+    "igbo": [
+      "Gaa hụ dọkịta ma ọ bụrụ na ị naghị ahụ ike.",
+      "Ekwela ka ịṅụ ọgwụ n’enweghị nduzi.",
+      "Ekwela ka ọrịa gawa ogologo oge tupu ịchọ enyemaka."
+    ]
   }
-  
+}

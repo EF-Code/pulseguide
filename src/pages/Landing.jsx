@@ -77,7 +77,7 @@ export default function Landing() {
             Our platform helps bridge that gap with culturally relevant, offline-friendly health content.
           </p>
           <button
-            onClick={() => user ? navigate("/menu") : navigate("/auth")}
+            onClick={() => navigate("/menu")}
             className="bg-white border border-green-500 text-green-700 font-semibold px-6 py-2 rounded hover:bg-green-600 hover:text-white transition"
           >
             🚀 Get Started
