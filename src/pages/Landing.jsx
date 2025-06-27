@@ -25,23 +25,32 @@ export default function Landing() {
           </button>
 
           {/* Auth Buttons */}
-          <div className="mt-6">
-            {!user ? (
-              <button
-                onClick={() => navigate("/auth")}
-                className="mt-4 bg-white border border-green-600 text-green-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-green-600 hover:text-white transition"
-              >
-                📝 Sign Up to Continue
-              </button>
-            ) : (
-              <button
-                onClick={logout}
-                className="mt-4 bg-red-100 border border-red-500 text-red-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-red-600 hover:text-white transition"
-              >
-                🚪 Logout ({user.username})
-              </button>
-            )}
-          </div>
+          <div className="mt-6 space-y-3">
+  {!user ? (
+    <>
+      <button
+        onClick={() => navigate("/auth")}
+        className="block w-full bg-green-600 text-white font-semibold px-6 py-3 rounded-lg shadow hover:bg-green-700 transition"
+      >
+        📝 Create a New Account
+      </button>
+      <button
+        onClick={() => navigate("/auth")}
+        className="block w-full bg-white border border-green-600 text-green-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-green-600 hover:text-white transition"
+      >
+        🔐 Login with Existing Account
+      </button>
+    </>
+  ) : (
+    <button
+      onClick={logout}
+      className="mt-4 bg-red-100 border border-red-500 text-red-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-red-600 hover:text-white transition"
+    >
+      🚪 Logout ({user.username})
+    </button>
+  )}
+</div>
+
         </div>
       </section>
 
@@ -68,7 +77,7 @@ export default function Landing() {
             Our platform helps bridge that gap with culturally relevant, offline-friendly health content.
           </p>
           <button
-            onClick={() => navigate("/menu")}
+            onClick={() => user ? navigate("/menu") : navigate("/auth")}
             className="bg-white border border-green-500 text-green-700 font-semibold px-6 py-2 rounded hover:bg-green-600 hover:text-white transition"
           >
             🚀 Get Started
