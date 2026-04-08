@@ -1,7 +1,7 @@
 {
-    "name": "myhealth-naija",
+    "name": "pulseguide-ai",
     "version": "2.0.0",
-    "description": "A mobile-first React + Vite experience sharing multilingual health tips for Nigerian communities.",
+    "description": "A conversational AI health advisor delivering English-first self-care guidance and reminders.",
     "license": "MIT",
     "repository": {
         "type": "git",

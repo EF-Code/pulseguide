@@ -5,8 +5,8 @@ export default function Header() {
     <header className="bg-white shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         <Link to="/" className="flex items-center space-x-2">
-          <img src="/logo.png" alt="MyHealth Naija Logo" className="h-8 w-8" />
-          <span className="text-green-700 font-bold text-xl">MyHealth Naija</span>
+          <img src="/logo.png" alt="PulseGuide AI Logo" className="h-8 w-8" />
+          <span className="text-green-700 font-bold text-xl">PulseGuide AI</span>
         </Link>
         <nav className="space-x-4">
             <Link to="/menu" className="text-green-700 hover:underline font-medium">
