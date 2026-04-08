@@ -24,13 +24,17 @@ export function AuthProvider({ children }) {
     return false;
   };
 
+  const register = (username, password) => {
+    return login(username, password);
+  };
+
   const logout = () => {
     setUser(null);
     localStorage.removeItem("user");
   };
 
   return (
-    <AuthContext.Provider value={{ user, login, logout }}>
+    <AuthContext.Provider value={{ user, login, logout, register }}>
       {children}
     </AuthContext.Provider>
   );

@@ -31,7 +31,7 @@ export default function AuthPage() {
     <Layout>
       <div className="max-w-sm mx-auto mt-10 p-6 bg-white rounded shadow text-center">
         <h2 className="text-2xl font-bold text-green-700 mb-4">
-          {isLogin ? "🔐 Login" : "🆕 Create Account"}
+          {isLogin ? "🔐 PulseGuide Sign In" : "🆕 Create PulseGuide Account"}
         </h2>
 
         <form onSubmit={handleSubmit} className="space-y-4 text-left">
@@ -82,7 +82,7 @@ export default function AuthPage() {
           }}
           className="mt-4 text-sm text-green-600 underline"
         >
-          {isLogin
+        {isLogin
             ? "Don’t have an account? Create one"
             : "Already have an account? Log in"}
         </button>

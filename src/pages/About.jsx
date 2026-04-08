@@ -3,24 +3,29 @@ import Layout from "../components/Layout";
 export default function About() {
   return (
     <Layout>
-      <div className="max-w-3xl mx-auto text-center">
-        <h2 className="text-3xl font-bold text-green-700 mb-4">About MyHealth Naija</h2>
-        <p className="text-gray-700 mb-4 text-lg">
-          MyHealth Naija is a health platform built to make health advice
-          accessible to Nigerians in their local languages. It’s made for areas with low internet, low literacy,
-          and limited access to professional healthcare.
+      <div className="max-w-3xl mx-auto text-center space-y-6">
+        <h2 className="text-3xl font-bold text-green-800 mt-4">About PulseGuide AI</h2>
+        <p className="text-gray-700 text-lg leading-relaxed">
+          PulseGuide AI is a conversational health advisor that stays focused on clarity,
+          empathy, and English-first communication. It weaves scientific public health guidance
+          with personal wellness nudges so people can feel confident navigating daily decisions.
         </p>
-
-        <div className="bg-green-50 p-6 rounded-xl text-left shadow-md mt-8">
-          <h3 className="text-green-700 font-semibold mb-2 text-xl">🎯 Our Mission</h3>
+        <div className="bg-white shadow-lg rounded-2xl p-6 text-left border border-green-100">
+          <h3 className="text-xl font-semibold text-green-800 mb-2">Our mission</h3>
           <p className="text-gray-600 mb-4">
-            To bridge the health information gap for rural and underserved communities using mobile-friendly,
-            multilingual content in audio and text formats and supply digital health tools with remote patient monitoring systems for the wellbeing of our beloved Nigerians.
+            To make reliable, science-backed health guidance understandable and accessible from anywhere,
+            with a human-friendly voice that reminds you of what matters most.
           </p>
-
-          <h3 className="text-green-700 font-semibold mb-2 text-xl">🤝 Partners & Contributors</h3>
-          <p className="text-gray-600 mb-4">Developed by TechMob.</p>
-
+          <h3 className="text-xl font-semibold text-green-800 mb-2">How it works</h3>
+          <p className="text-gray-600">
+            An AI assistant organizes curated tips across routine care, mental wellness, and preventative habits.
+            Every suggestion is paired with context so you know when to seek medical help, which is why
+            the product always nudges you back to qualified providers for anything complex.
+          </p>
+        </div>
+        <div className="text-sm text-gray-500 px-4">
+          ⓘ PulseGuide AI does not diagnose conditions or prescribe treatments. Always consult a licensed
+          practitioner for medical emergencies, prescription medications, or persistent symptoms.
         </div>
       </div>
     </Layout>
