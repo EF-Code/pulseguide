@@ -1,7 +1,15 @@
 {
     "name": "myhealth-naija",
     "version": "2.0.0",
-    "private": true,
+    "description": "A mobile-first React + Vite experience sharing multilingual health tips for Nigerian communities.",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/EF-Code/myhealth.git"
+    },
+    "bugs": {
+        "url": "https://github.com/EF-Code/myhealth/issues"
+    },
     "scripts": {
         "dev": "vite",
         "build": "vite build",
