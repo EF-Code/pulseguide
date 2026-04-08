@@ -1,114 +1,74 @@
-import { useLocation } from "react-router-dom";
-import { useState, useEffect } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import Layout from "../components/Layout";
 import tipsData from "../data/healthTips.json";
 
-const languageLabels = {
-  english: "🟣 English",
-  hausa: "🔵 Hausa",
-  yoruba: "🟢 Yoruba",
-  igbo: "🟡 Igbo"
-};
-
 export default function Advice() {
+  const navigate = useNavigate();
   const query = new URLSearchParams(useLocation().search);
-  const category = query.get("category") || "malaria";
-
-  const [lang, setLang] = useState("english");
-  const [tips, setTips] = useState([]);
-  const [viewMode, setViewMode] = useState("read");
-
-  useEffect(() => {
-    const selectedTips = tipsData[category]?.[lang] || [];
-    setTips(selectedTips);
-  }, [category, lang]);
-
-  const availableLanguages = Object.keys(tipsData[category] || {});
+  const category = query.get("category") || "hydration";
+  const categoryData = tipsData[category] || tipsData.hydration;
+  const availableCategories = Object.keys(tipsData);
 
   return (
     <Layout>
-      <div className="max-w-4xl mx-auto">
-        {/* Breadcrumb */}
-        <div className="text-sm text-gray-500 mb-6">
+      <div className="max-w-4xl mx-auto space-y-6">
+        <div className="text-sm text-gray-500">
           <a href="/" className="hover:underline">🏠 Home</a> &nbsp;/&nbsp;
           <a href="/menu" className="hover:underline">Topics</a> &nbsp;/&nbsp;
           <span className="capitalize text-green-700">{category}</span>
         </div>
 
-        {/* Header */}
-        <h2 className="text-3xl font-bold text-green-700 mb-4 capitalize">
-          {category} Tips
-        </h2>
-        <p className="text-gray-600 mb-6">
-          View or listen to these health tips in your preferred language.
-        </p>
+        <div className="bg-white rounded-2xl shadow-lg p-6">
+          <h2 className="text-3xl font-bold text-green-800 capitalize mb-2">
+            {category} focus
+          </h2>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            {categoryData.summary}
+          </p>
 
-        {/* Language Switcher */}
-        <div className="flex gap-3 mb-6 flex-wrap">
-          {["english", ...availableLanguages.filter(l => l !== "english")].map((key) => (
-            <button
-              key={key}
-              onClick={() => {
-                setLang(key);
-                setViewMode("read"); // reset to read mode on switch
-              }}
-              className={`px-4 py-2 rounded-md font-medium transition ${
-                key === lang
-                  ? "bg-green-600 text-white"
-                  : "bg-white text-green-700 border border-green-400"
-              }`}
-            >
-              {languageLabels[key] || key.toUpperCase()}
-            </button>
-          ))}
-        </div>
+          <div className="flex flex-wrap gap-2 mb-6">
+            {availableCategories.map((topic) => (
+              <button
+                key={topic}
+                onClick={() => navigate(`/advice?category=${topic}`)}
+                className={`px-3 py-1 rounded-full text-sm font-medium transition ${
+                  topic === category
+                    ? "bg-green-700 text-white"
+                    : "bg-gray-100 text-gray-700 hover:bg-green-100"
+                }`}
+              >
+                {topic}
+              </button>
+            ))}
+          </div>
 
-        {/* View Mode Toggle */}
-        <div className="flex gap-3 mb-6">
-          <button
-            onClick={() => setViewMode("read")}
-            className={`px-4 py-2 rounded-md font-medium transition ${
-              viewMode === "read"
-                ? "bg-green-600 text-white"
-                : "bg-white text-green-700 border border-green-400"
-            }`}
-          >
-            📖 Read
-          </button>
-          <button
-            onClick={() => setViewMode("listen")}
-            className={`px-4 py-2 rounded-md font-medium transition ${
-              viewMode === "listen"
-                ? "bg-green-600 text-white"
-                : "bg-white text-green-700 border border-green-400"
-            }`}
-          >
-            🔊 Listen
-          </button>
-        </div>
-
-        {/* Health Tips */}
-        <div className="bg-white p-6 rounded-xl shadow-lg">
-          {tips.length === 0 ? (
-            <p className="text-gray-500">No tips available in this language.</p>
-          ) : (
-            tips.map((tip, idx) => (
-              <div key={idx} className="mb-6 border-b pb-4">
-                <p className="text-green-800 mb-2 font-medium">#{idx + 1}</p>
-                {viewMode === "read" ? (
-                  <p className="text-gray-700 text-lg">{tip}</p>
-                ) : (
-                  <audio controls className="w-full">
-                    <source
-                      src={`/audio/${category}_${lang}_${idx + 1}.mp3`}
-                      type="audio/mp3"
-                    />
-                    Your browser does not support the audio element.
-                  </audio>
-                )}
+          <div className="divide-y divide-gray-200">
+            {categoryData.tips.map((tip, index) => (
+              <div key={tip} className="py-4">
+                <p className="text-green-800 font-semibold text-sm mb-1">
+                  Tip #{index + 1}
+                </p>
+                <p className="text-gray-700 leading-relaxed">{tip}</p>
               </div>
-            ))
-          )}
+            ))}
+          </div>
+
+          <div className="mt-8 bg-green-50 border border-green-200 rounded-2xl p-4">
+            <h3 className="text-lg font-semibold text-green-800 mb-1">
+              When to talk to a professional
+            </h3>
+            <p className="text-gray-600 leading-relaxed">
+              {categoryData.whenToSeeDoctor}
+            </p>
+          </div>
+        </div>
+
+        <div className="rounded-2xl bg-gradient-to-r from-green-700 to-teal-600 text-white p-6 shadow-lg">
+          <h3 className="text-xl font-semibold mb-2">AI notes</h3>
+          <p className="text-sm leading-relaxed">
+            PulseGuide AI synthesizes publicly available guidance to highlight common-sense actions.
+            It is not a diagnostic tool, so always prioritize an in-person evaluation if anything worsens.
+          </p>
         </div>
       </div>
     </Layout>

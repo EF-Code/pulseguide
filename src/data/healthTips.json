@@ -1,222 +1,56 @@
 {
-  "malaria": {
-    "english": [
-      "Sleep under mosquito nets to avoid bites.",
-      "Maintain a clean environment to prevent mosquito breeding.",
-      "Avoid stagnant water near your home."
+  "hydration": {
+    "summary": "Hydration powers every system. PulseGuide notices patterns and suggests gentle sips that prevent fatigue and headaches.",
+    "tips": [
+      "Carry a bottle with measured markers and aim for the next marker within 45 minutes.",
+      "Match each main meal with 8–10 ounces of water plus a savory snack so you remember to sip.",
+      "When you feel thirsty, pause and take three steady breaths before sipping to reset the body’s cues."
     ],
-    "hausa": [
-      "Ku kwana a cikin hanyar kariya daga sauro.",
-      "Kula da tsaftar muhalli don hana sauro ninkaya.",
-      "A guji ruwa tsaye kusa da gida."
-    ],
-    "yoruba": [
-      "Ma ṣe gbagbe lati lo neti l’ale.",
-      "Fọ ibi ti omi duro nigbagbogbo.",
-      "Lo oogun egboogi malaria bi dokita ba sọ."
-    ],
-    "igbo": [
-      "Jiri neti mee ka ị ghara inweta malaria.",
-      "Wee sachaa ebe mmiri n’egosi.",
-      "Iji ọgwụ mgbochi malaria bụ ihe dị mkpa."
-    ]
+    "whenToSeeDoctor": "If your lips or skin stay dry, you feel dizzy, or you are unable to keep fluids down, call a provider right away."
   },
-  "hygiene": {
-      "english": [
-        "Wash your hands regularly with soap.",
-        "Avoid using unclean toilets.",
-        "Clean food items before eating."
-      ],
-    "hausa": [
-      "A rika wanke hannu da sabulu.",
-      "A guji amfani da bandaki mara tsafta.",
-      "Tsaftace kayayyakin abinci kafin amfani."
+  "movement": {
+    "summary": "Micro-movement keeps joints mobile and mood steady. The AI reminds you to move in ways that fit your current energy.",
+    "tips": [
+      "Stand up every hour for a 60-second stretch or walk around the room.",
+      "Try a 5-minute bodyweight circuit (squats, chair dips, wall pushups) before the afternoon slump.",
+      "Pair movement with breathing: inhale while lifting arms, exhale while lowering."
     ],
-    "yoruba": [
-      "Fọ ọwọ rẹ nigbagbogbo pẹlu ọṣẹ.",
-      "Ma lo ile-igbonse ti ko mọ.",
-      "Wẹ eso ati ẹfọ ṣaaju ki o to jẹ wọn."
-    ],
-    "igbo": [
-      "Sacha aka gi ugboro ugboro na sabulu.",
-      "Ejila toilet na adighi ọcha.",
-      "Sachaa nri tupu iri ya."
-    ]
+    "whenToSeeDoctor": "If pain spikes during motion, or you notice swelling and redness, stop the activity and contact a medical professional."
   },
   "nutrition": {
-    "english": [
-      "Eat nutritious meals daily.",
-      "Include fruits and vegetables in your diet.",
-      "Drink plenty of water every day."
+    "summary": "Eating well doesn’t require perfection. PulseGuide breaks it into balanced, colorful meals and simple swaps.",
+    "tips": [
+      "Fill half of your plate with vegetables or fruit, adding color at every meal.",
+      "Distribute lean protein evenly across three meals to support energy and fullness.",
+      "Swap refined snacks for fiber-rich choices like oat clusters, nuts, or hummus with veggies."
     ],
-    "hausa": [
-      "Ci abinci mai gina jiki kowace rana.",
-      "Kara amfani da kayan lambu a abinci.",
-      "Rinka shan ruwa da yawa."
-    ],
-    "yoruba": [
-      "Maa jẹun to ni ilera lojojumo.",
-      "Ṣe afikun eso ati ẹfọ ninu ounjẹ rẹ.",
-      "Mu omi to pọju lojoojumọ."
-    ],
-    "igbo": [
-      "Nri nri dị mma kwa ụbọchị.",
-      "Tinyekwa akwukwo nri na nri gi.",
-      "Na-aṅụ mmiri kwa ụbọchị nke ọma."
-    ]
+    "whenToSeeDoctor": "Talk to a registered dietitian or clinician if you experience sudden appetite changes, unexplained weight loss, or digestive distress."
   },
-  "maternal health": {
-    "english": [
-      "Pregnant women should visit doctors regularly.",
-      "Eat balanced meals during pregnancy.",
-      "Avoid alcohol and tobacco while pregnant."
+  "stress": {
+    "summary": "Stress feels personal. This advisor offers calming practices and boundaries for digital overload.",
+    "tips": [
+      "Use box breathing (inhale 4, hold 4, exhale 6, hold 4) for three cycles before starting a task.",
+      "Schedule two 5-minute pauses during your day for mindful sensation checks—what do you hear, smell, feel?",
+      "Set one daily boundary, such as an evening silence window, to protect mental space."
     ],
-    "hausa": [
-      "Mata masu juna biyu su dinga ganin likita.",
-      "Ci abinci mai gina jiki yayin daukar ciki.",
-      "A guji shan taba da barasa yayin ciki."
-    ],
-    "yoruba": [
-      "Awon obinrin ti o loyun ki won maa ri dokita.",
-      "Maa jẹun to ni ilera nigba oyun.",
-      "Yago fun mimu taba ati oti nigba oyun."
-    ],
-    "igbo": [
-      "Ụmụ nwanyị ime kwesịrị ị na-eleta dọkịta.",
-      "Nri nri bara uru mgbe ị na-ime.",
-      "Zere ịṅụ sịga na mmanya n'oge ime."
-    ]
+    "whenToSeeDoctor": "If anxiety or worry keeps you from sleeping, eating, or engaging with loved ones, reach out to a mental health professional."
   },
-  "child care": {
-    "english": [
-      "Children should wash hands before eating.",
-      "Don’t let children drink unsafe water.",
-      "Ensure children receive vaccinations."
+  "sleep": {
+    "summary": "Rest matters. The AI helps you craft routines that reinforce consistency and minimize disruption.",
+    "tips": [
+      "Aim for the same bedtime and wake time across the week, even on weekends.",
+      "Wind down 30 minutes before lights out with calm content—skip screens and bright lights.",
+      "Limit caffeine intake after 2 p.m. and enjoy herbal tea or water in the evening."
     ],
-    "hausa": [
-      "Yara su rika wanke hannu kafin cin abinci.",
-      "Kada a bar yara su sha ruwa mara tsafta.",
-      "A tabbatar da yara suna samun rigakafi."
-    ],
-    "yoruba": [
-      "Ki ọmọ rẹ maa fọ ọwọ ṣaajuun.",
-      "Ma jẹ ki ọmọ mu omi ti ko mọ.",
-      "Ṣe idaniloju pe ọmọ rẹ gba ajesara."
-    ],
-    "igbo": [
-      "Mee ka ụmụaka sachaa aka tupu nri.",
-      "Ekwela ka ụmụaka na-aṅụ mmiri na-adịghị ọcha.",
-      "Jide n'aka na ha na-enweta ọgwụ mgbochi."
-    ]
+    "whenToSeeDoctor": "Consult a sleep specialist if you snore loudly, wake gasping, or still feel exhausted after a full night."
   },
-  "water safety": {
-    "english": [
-      "Boil water before drinking.",
-      "Drink only clean water.",
-      "Avoid water from rivers or ponds."
+  "prevention": {
+    "summary": "Routine prevention keeps you ahead of illness. PulseGuide organizes reminders for screenings and hygiene.",
+    "tips": [
+      "Wash hands thoroughly for 20 seconds after being in public spaces or handling shared surfaces.",
+      "Keep vaccines up to date and log any boosters or screenings in a calendar.",
+      "Plan an annual check-in with a primary provider to review labs, blood pressure, and goals."
     ],
-    "hausa": [
-      "A rika tafasa ruwa kafin sha.",
-      "Ruwa da ake sha ya kasance mai tsafta.",
-      "Guji sha daga tabkin ruwa ko rafuka."
-    ],
-    "yoruba": [
-      "Bọ omi ki o to mu.",
-      "Lo omi mimọ nikan fun mimu.",
-      "Ma mu omi lati odo tabi adagun."
-    ],
-    "igbo": [
-      "Tupuu mmiri tupu ịṅụ ya.",
-      "Naanị jiri mmiri dị ọcha.",
-      "Zere ịṅụ mmiri si na ọdọ ma ọ bụ ọdọ mmiri."
-    ]
-  },
-  "first aid": {
-    "english": [
-      "Clean wounds before applying bandages.",
-      "Keep a first aid kit at home.",
-      "Learn basic first aid procedures."
-    ],
-    "hausa": [
-      "A tan cuta da tsafta kafin dinki ko bandeji.",
-      "Rike kayan agajin gaggawa a gida.",
-      "A rika koyo yadda ake taimakawa gaggawa."
-    ],
-    "yoruba": [
-      "Nu ọgbẹ ki o to fi bandeji.",
-      "Ni apoti iranwọ pajawiri ni ile.",
-      "Kọ ẹkọ bi a ṣe n fun ni iranwọ pajawiri."
-    ],
-    "igbo": [
-      "Sachaa mmerụ tupu itinye bandeeji.",
-      "Nwere igbe enyemaka mbụ n'ụlọ.",
-      "Mụta ụzọ enyemaka mbụ si arụ ọrụ."
-    ]
-  },
-  "mental health": {
-      "english": [
-        "Take time to rest and relax.",
-        "Talking to someone can help.",
-        "Exercise to reduce stress."
-      ],
-    "hausa": [
-      "Yana da muhimmanci a huta sosai.",
-      "Magana da wani na iya taimakawa.",
-      "A guji damuwa ta hanyar motsa jiki."
-    ],
-    "yoruba": [
-      "Duro si isinmi to peye.",
-      "Sọ fun ẹnikan bi o ba ni wahala inu.",
-      "Ṣe idaraya lati dinku aapọn."
-    ],
-    "igbo": [
-      "Nọdụ ọdụ n’isi na-ezu ike.",
-      "Kwuo okwu na onye ị tụkwasịrị obi.",
-      "Mee mgbatị ahụ iji belata nrụgide."
-    ]
-  },
-  "disease prevention": {
-    "english": [
-      "Wash hands after using the toilet.",
-      "Get vaccinated as recommended.",
-      "Avoid contact with sick individuals."
-    ],
-    "hausa": [
-      "A rika wanke hannu bayan fita daga toilet.",
-      "Yi allurar rigakafi yadda likita ya fada.",
-      "Guji cudanya da masu cuta."
-    ],
-    "yoruba": [
-      "Fọ ọwọ rẹ lẹyin lilo ile-igbonse.",
-      "Gba ajesara to yẹ ni akoko to tọ.",
-      "Yago fun ifọwọkan pẹlu awọn alaisan."
-    ],
-    "igbo": [
-      "Sachaa aka gị mgbe ịpụchara n’ime toilet.",
-      "Nata ọgwụ mgbochi mgbe achọrọ ya.",
-      "Zere ịnọ nso mmadụ nwere ọrịa."
-    ]
-  },
-  "common illnesses": {
-    "english": [
-      "See a doctor if you feel unwell.",
-      "Don’t take medicine without advice.",
-      "Seek help early if symptoms appear."
-    ],
-    "hausa": [
-      "A rika ganin likita idan ba a jin dadi.",
-      "Kar a sha magani ba tare da shawarar likita ba.",
-      "A daina jinkirta neman taimako."
-    ],
-    "yoruba": [
-      "Ma lọ wo dokita ti ara ba n ṣe e.",
-      "Ma lo oogun laisi ifọwọsi dokita.",
-      "Ma ṣe pẹ lati wa iranlọwọ."
-    ],
-    "igbo": [
-      "Gaa hụ dọkịta ma ọ bụrụ na ị naghị ahụ ike.",
-      "Ekwela ka ịṅụ ọgwụ n’enweghị nduzi.",
-      "Ekwela ka ọrịa gawa ogologo oge tupu ịchọ enyemaka."
-    ]
+    "whenToSeeDoctor": "Contact a provider if you develop a fever that won’t break, persistent cough, or other concerning symptoms."
   }
 }
