@@ -1,6 +1,6 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "name": "PulseGuide AI",
+  "short_name": "PulseGuide",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
