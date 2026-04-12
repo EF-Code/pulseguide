@@ -12,8 +12,3 @@ PulseGuide AI is a conversational health advisor built with React + Vite. It sur
 - `src/context/AuthContext.jsx` maintains a simple mock auth store; the `register` helper currently maps to `login` for the demo.
 - `src/data/healthTips.json` stores each focus area with a `summary`, an array of `tips`, and a `whenToSeeDoctor` note so the Advice view can stay English-only and structure-friendly.
 - `src/components` contain the shared header, footer, and layout used across pages.
-
-## Next steps
-1. Replace the mock auth with a proper provider or integrate WebAuthn for real users.
-2. Swap in real AI responses or connect to a semantic search backend if you want dynamic content.
-3. Create unit or integration tests for the navigation flows and data-driven rendering (e.g., verifying `Advice` shows the right tip set per category).
